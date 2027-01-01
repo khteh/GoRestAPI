@@ -1,6 +1,6 @@
 module github.com/khteh/restapi
 
-go 1.18
+go 1.25.0
 
 replace github.com/khteh/fibonacci => ./fibonacci
 
@@ -10,7 +10,7 @@ require (
 )
 
 require (
-	golang.org/x/text v0.3.8 // indirect
+	golang.org/x/text v0.39.0 // indirect
 	rsc.io/quote v1.5.2 // indirect
 	rsc.io/sampler v1.3.0 // indirect
 )
